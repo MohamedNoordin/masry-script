@@ -1,0 +1,11 @@
+{
+  "name": "masry-js",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "masrify": "node ./masrify.js",
+    "demasrify": "node ./demasrify.js",
+    "egyptify": "node ./masrify.js",
+    "degyptify": "node ./demasrify.js"
+  }
+}
